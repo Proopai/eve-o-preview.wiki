@@ -6,7 +6,7 @@ EVE-O-Preview is a single file application. There is no install/update procedure
 # v8.0.2.0 Update Information
 When updating EVE-O-Preview to .NET v8 we found that Wine v8 could no longer run EVE-O. We updated the runner in Lutris to Wine 10 Staging and it began functioning again. After this update we found that EVE Online does not function in Lutris above Wine v8. We reached out to the Lutris developers about this issue, and was told "Just use `ge-proton` as the runner."
 
-With the release of v8.0.2.0 we have added support for Proton (Steam). Because of this we no longer need to manage wine versions inside Lutris and can run everything on the `ge-proton` runner inside Lutris. Below are the steps to conduct to switch over to Proton in Lutris.
+With the release of v8.0.2.0 we have added support for Proton (Steam). Because of this we no longer need to manage wine versions inside Lutris and can run everything on the `ge-proton` runner inside Lutris. Below are the steps to switch over to Proton in Lutris.
 
 ## Updating EVE ONLINE in Lutris to Proton
 **WARNING:** Changing the runner of your install inside Lutris will cause the EVE Launcher to forget your added accounts and Launch groups and will need to be re-added. Your saved profiles **WILL** persist and will be selectable in the Launcher.
