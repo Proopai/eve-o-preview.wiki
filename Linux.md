@@ -1,4 +1,8 @@
 # Installing EVE-O-Preview
+## Dependencies
+- `wmctrl`
+- `dotnet8desktop` inside your wine prefix
+
 EVE-O-Preview is a single file application. There is no install/update procedures. Simply download and place the EXE in your prefix and execute it. Updating is just overwriting the old file with the new file.
 - Download latest Linux release zip. https://github.com/Proopai/eve-o-preview/releases
 - Unzip .EXE file and place inside your EVE Online Wine/Proton prefix.
