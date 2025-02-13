@@ -1,0 +1,29 @@
+# Installing EVE-O-Preview
+EVE-O-Preview is a single file application. There is no install/update procedures. Simply download and place the EXE in your prefix and execute it. Updating is just overwriting the old file with the new file.
+- Download latest Linux release zip. https://github.com/Proopai/eve-o-preview/releases
+- Unzip .EXE file and place inside your EVE Online Wine/Proton prefix.
+
+# v8.0.2.0 Update Information
+When updating EVE-O-Preview to .NET v8 we found that Wine v8 could no longer run EVE-O. We updated the runner in Lutris to Wine 10 Staging and it began functioning again. After this update we found that EVE Online does not function in Lutris above Wine v8. We reached out to the Lutris developers about this issue, and was told "Just use `ge-proton` as the runner."
+
+With the release of v8.0.2.0 we have added support for Proton (Steam). Because of this we no longer need to manage wine versions inside Lutris and can run everything on the `ge-proton` runner inside Lutris. Below are the steps to conduct to switch over to Proton in Lutris.
+
+## Updating EVE ONLINE in Lutris to Proton
+**WARNING:** Changing the runner of your install inside Lutris will cause the EVE Launcher to forget your added accounts and Launch groups and will need to be re-added. Your saved profiles **WILL** persist and will be selectable in the Launcher.
+- Right-Click your EVE Online game in your Lutris UI and select `configure`
+- Go to the `Runner options` tab and in the `Wine version` drop down select `ge-proton`
+- Hit `Save`
+
+## Updating EVE-O-PREVIEW in your prefix
+In v8.0.2.0 we made sure file names are uniformed. Because of this your `.json` config file name will be renamed to `EVE-O-Preview.json`. If you do not update the name of your existing config file, EVE-O will ignore it and generate a new one.
+- Copy the new `.EXE` file to your prefix location.
+- Rename the `.json` config file to `EVE-O-Preview.json`
+
+# Install EVE-O-PREVIEW as a Lutris game
+Doing this will allow you to easily make a task manager icon to click without having to open Lutris.
+- In Lutris hit the `+` sign to create a new game and select `Add locally installed game`
+- In the `Game info` tab select `Wine` as the runner.
+- In the `Game options` tab browse your `EVE-O-Preview.exe` file inside the prefix you want to use it with.
+- In the `Runner options` tab select `ge-proton` as the `Wine version`
+
+
