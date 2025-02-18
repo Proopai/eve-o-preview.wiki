@@ -1,5 +1,5 @@
 # Installing EVE-O-Preview
-## Linux Dependencies
+### Linux Dependencies
 - `wmctrl`
 
 EVE-O-Preview is a single file application. There is no install/update procedures. Simply download and place the EXE in your prefix and execute it. Updating is just overwriting the old file with the new file.
