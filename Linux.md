@@ -1,3 +1,14 @@
+# Installing EVE Online (Lutris v0.5.18)
+#### EVE-O-Preview Script
+- Download the EVE Online Lutris script https://github.com/Proopai/eve-o-preview/blob/master/assets/Lutris-EVE-Online.yaml
+- In Lutris hit the `+` sign to create a new game and select `Install from a local install script`
+- Select the downloaded script and click install
+- Click install again
+- Set your prefix install location
+- Click install again to finish the install and close the installer window when finished.
+- Right click the new EVE-O-Preview game in your inventory and select configure
+- In the `Runner options` tab select `ge-proton` as the `Wine version`
+
 # Installing EVE-O-Preview
 ### Linux Dependencies
 - `wmctrl`
