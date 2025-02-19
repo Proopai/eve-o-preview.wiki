@@ -24,6 +24,20 @@ In v8.0.2.0 we made sure file names are uniformed. Because of this your `.json` 
 
 # Install EVE-O-PREVIEW as a Lutris game
 Doing this will allow you to easily make a task manager icon to click without having to open Lutris.
+
+#### SCRIPTED INSTALL
+- Download script https://github.com/Proopai/eve-o-preview/blob/master/assets/Lutris-EVE-O-Preview.yaml
+- In Lutris hit the `+` sign to create a new game and select `Install from a local install script`
+- Select the downloaded script and click install
+- Click install again
+- Select the prefix folder you would like to use this instance of EVE-O-Preview for and hit continue.
+- Click install again to finish the install and close the installer window when finished.
+- Right click the new EVE-O-Preview game in your inventory and select configure
+- In the `Runner options` tab select `ge-proton` as the `Wine version`
+
+#### MANUAL INSTALL
+- Download ther latest Linux EXE https://github.com/Proopai/eve-o-preview/releases
+- Unzip your EXE file and place it inside the prefix you want to use it with 
 - In Lutris hit the `+` sign to create a new game and select `Add locally installed game`
 - In the `Game info` tab select `Wine` as the runner.
 - In the `Game options` tab browse your `EVE-O-Preview.exe` file inside the prefix you want to use it with.
