@@ -1,7 +1,7 @@
 ## Preview Position
 In this section you can hard code the location of you previews on your monitors.
 
-"0, 0" = Very top left pixel of your left most monitor
+`"0, 0" = Very top left pixel of your left most monitor`
 ```
 "FlatLayout": {
     "EVE - Toon1": "995, 30",
