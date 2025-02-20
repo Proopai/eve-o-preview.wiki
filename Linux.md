@@ -1,5 +1,5 @@
 # Installing EVE Online (Lutris v0.5.18)
-- Download the EVE Online Lutris script https://github.com/Proopai/eve-o-preview/blob/master/assets/Lutris-EVE-Online.yaml
+- Download the EVE Online Lutris script https://lutris.net/api/installers/eve-online-dec-2023-launcher?format=json
 - In Lutris hit the `+` sign to create a new game and select `Install from a local install script`
 - Select the downloaded script and click install
 - Click install again
