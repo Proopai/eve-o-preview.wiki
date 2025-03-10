@@ -1,5 +1,5 @@
 ### ATTENTION LINUX USERS
-A small subsection of non-deb linux users are experiencing issues with not being able to switch windows after switching to proton. We are aware of the issue and are working on a patch to correct it. These people have also seen positive results switching to steam and using steam tinker to launch EVE-O. If nothing works for you, please rollback to v8.0.0.0 while we work through the issue.
+A small subsection of non-deb linux users are experiencing issues with not being able to switch windows after switching to proton. This seems to be an issue with `wmctrl` path being different than on Debian derivatives. We are aware of the issue and are working on a patch to correct it. These people have also seen positive results switching to steam and using steam tinker to launch EVE-O. If nothing works for you, please rollback to v8.0.0.0 while we work through the issue.
 
 # Installing EVE Online (Lutris v0.5.18)
 - Grab the EVE Online Lutris script from the Lutris website. https://lutris.net/games/install/23983/view
