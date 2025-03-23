@@ -1,6 +1,10 @@
 ### ATTENTION LINUX USERS
 A small subsection of non-deb linux users are experiencing issues with not being able to switch windows after switching to proton. We are aware of the issue and are working with others in the Discord to isolate these issues. If nothing works for you, please rollback to v8.0.0.0.
 
+## Supported Runners
+- `ge-proton`
+- `wine-10+ staging`
+
 # Installing EVE Online (Lutris v0.5.18+)
 - In Lutris hit the `+` sign to create a new game and select `Search the Lutris site for installers`
 - Search `eve online` and select it
@@ -20,9 +24,7 @@ EVE-O-Preview is a single file application. There is no install/update procedure
 - Unzip .EXE file and place inside your EVE Online Wine/Proton prefix.
 
 # v8.0.2.0 Update Information
-When updating EVE-O-Preview to .NET v8 we found that Wine v8 could no longer run EVE-O. We updated the runner in Lutris to Wine 10 Staging and it began functioning again.
-
-With the release of v8.0.2.0 we have added support for Proton (Steam). Because of this we no longer need to manage wine versions inside Lutris and can run everything on the `ge-proton` runner inside Lutris. Below are the steps to switch over to Proton in Lutris.
+When updating EVE-O-Preview to .NET v8 we found that Wine v8 could no longer run EVE-O. With the release of v8.0.2.0 we have added support for Proton (Steam). Because of this we no longer need to manage wine versions inside Lutris and can run everything on the `ge-proton` runner inside Lutris. Below are the steps to switch over to Proton in Lutris.
 
 ## Updating EVE ONLINE in Lutris to Proton
 **WARNING:** Changing the runner of your install inside Lutris will cause the EVE Launcher to forget your added accounts and Launch groups and will need to be re-added. Your saved profiles **WILL** persist and will be selectable in the Launcher.
