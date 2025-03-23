@@ -1,5 +1,5 @@
 ### ATTENTION LINUX USERS
-A small subsection of non-deb linux users are experiencing issues with not being able to switch windows after switching to proton. We are aware of the issue and are working with others in the Discord to isolate these issues. If nothing works for you, please rollback to v8.0.0.0 while we work through the issue.
+A small subsection of non-deb linux users are experiencing issues with not being able to switch windows after switching to proton. We are aware of the issue and are working with others in the Discord to isolate these issues. If nothing works for you, please rollback to v8.0.0.0.
 
 # Installing EVE Online (Lutris v0.5.18+)
 - In Lutris hit the `+` sign to create a new game and select `Search the Lutris site for installers`
