@@ -1,15 +1,16 @@
 ### ATTENTION LINUX USERS
 A small subsection of non-deb linux users are experiencing issues with not being able to switch windows after switching to proton. This seems to be an issue with `wmctrl` path being different than on Debian derivatives. We are aware of the issue and are working on a patch to correct it. These people have also seen positive results switching to steam and using steam tinker to launch EVE-O. If nothing works for you, please rollback to v8.0.0.0 while we work through the issue.
 
-# Installing EVE Online (Lutris v0.5.18)
-- Grab the EVE Online Lutris script from the Lutris website. https://lutris.net/games/install/23983/view
-- In Lutris hit the `+` sign to create a new game and select `Install from a local install script`
-- Select the downloaded script and click install
-- Click install again
-- Set your prefix install location
-- Click install again to finish the install and close the installer window when finished.
-- Right click the new EVE Online game in your inventory and select configure
-- In the `Runner options` tab select `ge-proton` as the `Wine version`
+# Installing EVE Online (Lutris v0.5.18+)
+- In Lutris hit the `+` sign to create a new game and select `Search the Lutris site for installers`
+- Search `eve online` and select it
+- Click the `install` button for `Dec 2023 Launcher`
+- Define your install location and click `continue`
+- Click install again to begin the install process
+- When the EVE Launcher window appears, close it to complete the Lutris install.
+- Go the the settings of your new created EVE game and in the `Runner options` tab select `ge-proton` as the `Wine version` and `save`
+- Now you can start the EVE Laucher and begin the client download process and adding your accounts.
+
 
 # Installing EVE-O-Preview
 ### Linux Dependencies
