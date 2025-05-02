@@ -5,7 +5,7 @@ A small subsection of Linux users are experiencing issues with not being able to
 - `ge-proton` - Comes standard with Lutris
 - `wine-10+ staging` - Must be downloaded and added to Lutris manually.
 
-## Recommended Installer EVE Online & EVE-O Preview (Flatpak) - 
+## Recommended Installer EVE Online & EVE-O Preview (Flatpak)
 Thanks to @nmlynch94 this installer uses flatpak to package EVE Online and EVE-O Preview natively to your Linux OS and makes applications in your launcher. No need to use Steam or Lutris.
 
 https://github.com/nmlynch94/com.eveonline.EveOnline
