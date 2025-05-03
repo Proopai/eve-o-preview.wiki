@@ -1,12 +1,47 @@
+## Preview Label Font Size and Color
+```
+"OverlayLabelColor": "Yellow",
+"OverlayLabelSize": 10,
+```
+
+## Application Icon Customization
+You can change the style of your EVE-O application icon.
+
+`Available Options:` `IconOriginal, IconDefault, IconAmber, IconBlue, IconCherry, IconDal, IconDark, IconMint, IconPurple, IconUrns`
+
+`"IconName": "IconDal",`
+
+## Enable Preview Highlight, Color and Thickness
+Allows you to make the highlight border around the active preview window thicker.
+```
+"EnableActiveClientHighlight": true,
+"ActiveClientHighlightColor": "White",
+"ActiveClientHighlightThickness": 1,
+```
+
+## Login Thumbnail Location
+This setting allows you to position the login screen preview. Due to clients having the same window name before login, all login clients previews will be stacked. Set a dedicated cycle group for "EVE" so you can cycle between them.
+
+`"LoginThumbnailLocation": "5, 5",`
+
+
+## Per Client Layout
+Placeholder
+```
+"PerClientLayout": {
+
+},
+```
+
 ## Preview Position
 In this section you can hard code the location of you previews on your monitors.
 
 `"0, 0" = Very top left pixel of your left most monitor`
 ```
 "FlatLayout": {
-    "EVE - Toon1": "995, 30",
-    "EVE - Toon2": "1226, 30",
-    "EVE - Toon3": "1457, 30"
+    "EVE - Toon1": "100, 30",
+    "EVE - Toon2": "400, 30",
+    "EVE - Toon3": "700, 30"
 },
 ```
 ## Client Layout
