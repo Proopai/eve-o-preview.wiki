@@ -1,3 +1,6 @@
+### Linux Dependencies
+- `wmctrl`
+
 ## Supported Runners
 - `ge-proton` - Comes standard with Lutris
 - `wine-10+ staging` - Must be downloaded and added to Lutris manually.
@@ -19,8 +22,6 @@ https://github.com/nmlynch94/com.eveonline.EveOnline
 - Now you can start the EVE Laucher and begin the client download process and adding your accounts.
 
 ## Installing EVE-O-Preview
-### Linux Dependencies
-- `wmctrl`
 
 EVE-O-Preview is a single file application. There is no install/update procedures. Simply download and place the EXE in your prefix and execute it on behalf of your prefix. Updating is just overwriting the old file with the new file.
 - Download latest Linux release zip. https://github.com/Proopai/eve-o-preview/releases
