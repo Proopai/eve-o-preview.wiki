@@ -1,4 +1,4 @@
-### Linux Dependencies
+## Linux Dependencies
 - `wmctrl`
 
 ## Supported Runners
