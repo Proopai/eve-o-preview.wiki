@@ -1,6 +1,3 @@
-## ATTENTION
-A small subsection of Linux users are experiencing issues with not being able to switch windows or missing previews. We are aware of the issue and are working with others in the Discord to isolate these issues. Please come to the Discord and lets us know, we have had success in supporting users having issues. With many linux variants, sometimes a unique fix is required.
-
 ## Supported Runners
 - `ge-proton` - Comes standard with Lutris
 - `wine-10+ staging` - Must be downloaded and added to Lutris manually.
