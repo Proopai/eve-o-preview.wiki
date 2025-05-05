@@ -61,5 +61,3 @@ Doing this will allow you to easily make a task manager icon to click without ha
 - In the `Game info` tab select `Wine` as the runner.
 - In the `Game options` tab browse your `EVE-O-Preview.exe` file inside the prefix you want to use it with.
 - In the `Runner options` tab select `ge-proton` as the `Wine version`
-
-
