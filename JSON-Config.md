@@ -9,7 +9,6 @@ Hotkeys must match .NET formatting and is case sensitive. If the hotkey isn't fo
   ],
   "CycleGroup1BackwardHotkeys": [
     "Alt+Oemtilde",
-    "Control+X"
   ],
   "CycleGroup1ClientsOrder": {
     "EVE - Example Logi Toon 1": 1,
@@ -30,7 +29,6 @@ Since v8.0.2.1 EVE-O has the ability to hotkey cycle without specifying the toon
   ],
   "CycleGroup1BackwardHotkeys": [
     "Alt+Oemtilde",
-    "Control+X"
   ],
   "CycleGroup1ClientsOrder": {},
 ```
