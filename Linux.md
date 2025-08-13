@@ -14,7 +14,7 @@ Install: `curl -fSsL https://raw.githubusercontent.com/nmlynch94/com.eveonline.E
 
 EVE Location: `~/.local/share/flatpak/app/com.eveonline.EveOnline/`
 
-EVE-O Location: `~/.var/app/com.eveonline.EveOnline/data/`
+EVE-O JSON: `~/.var/app/com.eveonline.EveOnline/data/`
 
 ## Installing EVE Online (Lutris v0.5.18+)
 - In Lutris hit the `+` sign to create a new game and select `Search the Lutris site for installers`
