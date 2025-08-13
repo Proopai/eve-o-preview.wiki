@@ -9,7 +9,12 @@
 Thanks to @nmlynch94 this installer uses flatpak to package EVE Online and EVE-O Preview natively to your Linux OS and makes applications in your launcher. No need to use Steam or Lutris.
 
 https://github.com/nmlynch94/com.eveonline.EveOnline
-- `curl -fSsL https://raw.githubusercontent.com/nmlynch94/com.eveonline.EveOnline/refs/heads/main/install-eve-online-repo.sh | bash`
+
+Install: `curl -fSsL https://raw.githubusercontent.com/nmlynch94/com.eveonline.EveOnline/refs/heads/main/install-eve-online-repo.sh | bash`
+
+EVE Location: `~/.local/share/flatpak/app/com.eveonline.EveOnline/`
+
+EVE-O Location: `~/.var/app/com.eveonline.EveOnline/data/`
 
 ## Installing EVE Online (Lutris v0.5.18+)
 - In Lutris hit the `+` sign to create a new game and select `Search the Lutris site for installers`
