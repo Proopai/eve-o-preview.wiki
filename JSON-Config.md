@@ -135,7 +135,7 @@ This config set will allow you to preview any window defined by its process in y
 ```
 
 ## Prevent Preview Per Client
-This config set will allow you to disable the animated preview of you client. It will set a static, customizable background color.
+This config set will allow you to disable the animated preview of you client. It will set a static, customizable background color. Default value is false.
 ```json
   "PerClientPreventPreviews": {
     "EVE - Toon1": true,
